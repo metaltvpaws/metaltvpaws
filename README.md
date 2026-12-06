@@ -2,13 +2,13 @@
 
 <div align="center">
  
-<img width="736" height="414" alt="Image" src="https://github.com/user-attachments/assets/26429e19-1269-47bc-9bb5-9ac98d842389" />
+<img width="736" height="414" alt="Image" src="https://github.com/user-attachments/assets/26429e19-1269-47bc-9bb5-9ac98d842389"/>
 
 </div>
 
 <div align="center">
  
-<img width="2137" height="968" alt="Image" src="https://github.com/user-attachments/assets/0c42c7c2-f9f8-4f67-b21b-547b6a5b52ef" />
+<img width="2137" height="968" alt="Image" src="https://github.com/user-attachments/assets/0c42c7c2-f9f8-4f67-b21b-547b6a5b52ef"/>
 
 </div>
 
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-<img width="764" height="548" alt="Screenshot_20261030-190342" src="https://github.com/user-attachments/assets/ff70f3c9-310c-4582-9da5-6fbf0c0a94ab" />
+<img width="764" height="548" alt="Screenshot_20261030-190342" src="https://github.com/user-attachments/assets/ff70f3c9-310c-4582-9da5-6fbf0c0a94ab"/>
 
 </div>
 
@@ -42,7 +42,7 @@ me andmy bum trio😂😂
 
 <div align="center">
 
- <img width="736" height="414" alt="Image" src="https://github.com/user-attachments/assets/4058fea1-d990-4973-948c-a4668ee7ed1c" />
+ <img width="736" height="414" alt="Image" src="https://github.com/user-attachments/assets/4058fea1-d990-4973-948c-a4668ee7ed1c"/>
 
 </div>
 
